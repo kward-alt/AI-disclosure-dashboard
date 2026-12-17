@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AI disclosure in research journals</title><link rel="stylesheet" href="styles.css"><script defer src="policy-data.js"></script><script defer src="dashboard.js"></script></head>
+<body><main><header><div class="hero-brand"><p class="eyebrow">TEAM SCIENCE / DISCUSSION TOOL</p><img class="esiil-logo" src="esiil-logo-horizontal.png" width="1282" height="447" alt="ESIIL: Environmental Data Science Innovation and Impact Lab"></div><h1>AI disclosure in research journals</h1><p class="intro">Start by selecting an AI task and compare that with how journals in this review require or recommend disclosures. Use this dashboard as a tool to discuss with your team how you will handle AI disclosures, and if and how this may change the kind of analysis you do, and which journals you are eligible to submit to.</p><p class="snapshot" id="date"></p><p class="header-contact">If you have questions or recommendations for additional journals you would like to see, please reach out to <a href="https://cires.colorado.edu/people/kayleigh-ward">Dr. Kayleigh Ward</a>, Research Scholar (Team Science), Environmental Data Science Innovation and Impact Lab, University of Colorado Boulder.</p><a class="method-button" href="methodology.html">Methodology</a></header>
+<section class="discussion" aria-labelledby="discuss">
+<h2 id="discuss">Discuss with your team</h2>
+<p>As you and your team use this tool, consider these reflection questions on your work:</p>
+<ol>
+<li>Would the journal treat your work under any of these AI task categories as light editing, generating new content, or part of the research method?</li>
+<li>Based on these AI tasks, what and how should your team record your use of AI to ensure proper disclosure when you submit?</li>
+<li>These AI tasks are not exhaustive. As a result, if a specific use your team had is not included, or there are guidance conflicts, who is going to check this with the journal before the team continues with their work and that particular AI use?</li>
+</ol>
+<p>ESIIL teams are recommended to use our <a href="https://cu-esiil.github.io/ESIIL_community_care/resources/AI_tracker/">AI Scoreboard</a> to help track these AI uses, and we greatly encourage teams to innovate that spreadsheet to match their collaboration style and work needs.</p>
+</section>
+<section aria-labelledby="explore"><h2 id="explore">Compare journal guidance</h2><div class="controls"><label>Research field<select id="field"></select></label><label>GAIDeT category<select id="category"></select></label><label>AI task<select id="task"></select></label><label>Journal<select id="primary"></select></label><label>Compare with journal option 1<select id="secondary"></select></label><label>Compare with journal option 2<select id="tertiary"></select></label></div><p class="hint">The GAIDeT category filters the AI task list. Each journal card shows its status for the selected AI task, not for the whole GAIDeT category. The field filter narrows the first journal list. Both comparison menus include journals from every field. You can leave either set to No comparison.</p><h3 id="selected-task"></h3><div id="results" class="results" aria-live="polite" aria-labelledby="selected-task"></div>
+<aside class="code-key" aria-labelledby="task-code-key">
+<h3 id="task-code-key">GAIDeT task code key</h3>
+<p>The mapping notes use this dashboard's shorthand for tasks in <a href="https://doi.org/10.1080/08989621.2025.2544331">GAIDeT Table 1</a>. The letters identify the category and the number identifies the task within it. For example, <strong>W6</strong> means <strong>Translation</strong> in <strong>Writing and editing</strong>. These are not official GAIDeT codes or disclosure ratings.</p>
+<details id="task-code-list"><summary>Show all task codes by category</summary><div id="task-code-groups" class="code-groups"></div></details>
+</aside></section>
+
+<footer><p>GAIDeT task labels come from <a href="https://doi.org/10.1080/08989621.2025.2544331">Suchikova et al., Table 1</a>. The journal mappings are our interpretation, not part of the taxonomy or journal guidance. No AI tools are run here, and your selections are not saved.</p></footer></main></body></html>
