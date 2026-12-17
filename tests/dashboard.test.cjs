@@ -6,8 +6,8 @@ const path = require("node:path");
 const test = require("node:test");
 const vm = require("node:vm");
 
-const root = path.resolve(__dirname, "..");
-const read = (name) => fs.readFileSync(path.join(root, name), "utf8");
+const site = path.resolve(__dirname, "..", "docs");
+const read = (name) => fs.readFileSync(path.join(site, name), "utf8");
 const { window: { DISCLOSURE_DATA: data } } = vm.runInNewContext(
   read("policy-data.js") + "\n({ window })", { window: {} }
 );
@@ -58,8 +58,10 @@ test("local asset links work from a project site subpath", () => {
     for (const [, target] of html.matchAll(/(?:href|src)="([^"]+)"/g)) {
       if (/^(https:|#)/.test(target)) continue;
       assert.ok(!target.startsWith("/"), page + ": " + target);
-      assert.ok(fs.existsSync(path.join(root, target)), page + ": " + target);
+      const asset = path.resolve(site, target);
+      assert.ok(asset.startsWith(site + path.sep), page + ": " + target);
+      assert.ok(fs.existsSync(asset), page + ": " + target);
     }
   }
-  assert.ok(fs.existsSync(path.join(root, ".nojekyll")));
+  assert.ok(fs.existsSync(path.join(site, ".nojekyll")));
 });
